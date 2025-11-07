@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@tailwind utilities;
+
+/* small convenience utility classes (can be extended or moved into component-level styles) */
+.input-style {
+  @apply border border-gray-200 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-200;
+}
+.textarea-style {
+  @apply border border-gray-200 rounded-md px-3 py-2 text-sm h-20 focus:outline-none focus:ring-2 focus:ring-indigo-200;
+}
+.btn-primary {
+  @apply bg-indigo-600 text-white rounded-md px-3 py-2 text-sm hover:bg-indigo-700;
+}
+.btn-ghost {
+  @apply bg-transparent text-indigo-600 px-2 py-1 rounded-md hover:bg-gray-100;
+}
